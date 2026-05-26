@@ -2,7 +2,7 @@
 
 **Founder do Wiver | Product builder focado em SaaS, automacao e IA para negocios locais.**
 
-Eu construo produtos digitais de ponta a ponta: estrategia, UX, frontend, backend, banco de dados, automacoes, pagamentos, operacao e crescimento. Meu foco hoje e transformar negocios locais em operacoes mais independentes, recorrentes e automatizadas, especialmente no mercado de delivery.
+Construo produtos digitais de ponta a ponta: estrategia, UX, frontend, backend, banco de dados, automacoes, pagamentos, operacao e crescimento. Meu foco hoje e transformar negocios locais em operacoes mais independentes, recorrentes e automatizadas, especialmente no mercado de delivery.
 
 ## Produto principal
 
