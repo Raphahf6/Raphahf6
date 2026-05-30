@@ -1,4 +1,4 @@
-# Raphael Meneses
+# Raphael Menezes
 
 **Founder do Wiver | Product builder focado em SaaS, automacao e IA para negocios locais.**
 
